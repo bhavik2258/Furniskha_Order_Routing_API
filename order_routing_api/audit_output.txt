@@ -1,0 +1,16 @@
+
+drivers.csv
+  No issues found.
+
+trucks.csv
+  No issues found.
+
+orders.csv
+  row 31: duplicate order_id O0001 (first seen on row 2; conflicting content)
+  row 21: volume_m3 39.7 exceeds every truck's capacity (maximum 38 m3)
+  row 27: weight_kg 9000 exceeds every truck's capacity (maximum 7000 kg)
+  row 29: weight_kg must be positive (found 0)
+  row 29: volume_m3 must be positive (found 0)
+  5 issue(s)
+
+Summary: 5 issue(s) - drivers.csv 0, trucks.csv 0, orders.csv 5.

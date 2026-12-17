@@ -1,0 +1,13 @@
+
+> order_routing_api@1.0.0 test
+> jest --runInBand
+
+PASS test/api.test.js
+PASS server/tests/health.test.js
+PASS test/rules.test.js
+
+Test Suites: 3 passed, 3 total
+Tests:       17 passed, 17 total
+Snapshots:   0 total
+Time:        1.784 s, estimated 2 s
+Ran all test suites.
